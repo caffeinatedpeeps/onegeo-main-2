@@ -8,9 +8,6 @@
 
 ---
 
-## 📺 Demo Video
-[**Click Here to Watch the Demo**](https://youtu.be/n13Xh4UK-kI)
-
 ## 📸 Interface Preview
 
 ### 1. The Dashboard & Authentication
